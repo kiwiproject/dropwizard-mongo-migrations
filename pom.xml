@@ -31,12 +31,12 @@
         <kiwi.version>5.5.0</kiwi.version>
         <kiwi-bom.version>3.3.7</kiwi-bom.version>
         <mongock.version>5.5.1</mongock.version>
-        <spring-boot.version>4.1.3</spring-boot.version>
+        <spring-boot.version>4.2.0</spring-boot.version>
 
         <!-- Versions for managed transitive dependencies -->
         
         <!-- See note below on plexus-utils re: a Directory Traversal CVE fixed by this version -->
-        <plexus-utils.version>4.1.0</plexus-utils.version>
+        <plexus-utils.version>4.2.0</plexus-utils.version>
 
         <!-- Versions for test dependencies -->
         <kiwi-test.version>4.4.0</kiwi-test.version>
